@@ -26,7 +26,7 @@ end
 
 group :development do
   gem "web-console"
-  gem "listen", "~> 3.7"
+  gem "listen", "~> 3.10"
 end
 
 group :test do
